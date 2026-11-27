@@ -1,4 +1,4 @@
-# Wall Climbing Robot 🤖
+# Wall Climbing Robot 
 
 Senior Design Project (EENG 490), B.Sc. in Electronic Engineering, University of Bahrain (2022–2023).
 
